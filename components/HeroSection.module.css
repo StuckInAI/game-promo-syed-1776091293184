@@ -1,0 +1,231 @@
+.hero {
+  background: linear-gradient(135deg, var(--color-green) 0%, var(--color-green-dark) 100%);
+  position: relative;
+  padding: 5rem 1.5rem 7rem;
+  overflow: hidden;
+}
+
+.inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 3rem;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  background: var(--color-yellow);
+  color: var(--color-green-dark);
+  font-weight: 700;
+  font-size: 0.88rem;
+  padding: 0.38rem 1rem;
+  border-radius: 25px;
+  width: fit-content;
+  letter-spacing: 0.5px;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: 900;
+  color: var(--color-white);
+  line-height: 1.15;
+}
+
+.highlight {
+  color: var(--color-yellow);
+}
+
+.subtitle {
+  color: rgba(255,255,255,0.85);
+  font-size: 1.1rem;
+  line-height: 1.7;
+  max-width: 480px;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.primaryBtn {
+  background: var(--color-yellow);
+  color: var(--color-green-dark);
+  padding: 0.85rem 2rem;
+  border-radius: 30px;
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: background var(--transition), transform var(--transition);
+  box-shadow: 0 4px 14px rgba(245,197,24,0.35);
+}
+
+.primaryBtn:hover {
+  background: var(--color-yellow-light);
+  transform: translateY(-2px);
+}
+
+.secondaryBtn {
+  background: transparent;
+  color: var(--color-white);
+  padding: 0.85rem 2rem;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  border: 2px solid rgba(255,255,255,0.5);
+  transition: border-color var(--transition), background var(--transition);
+}
+
+.secondaryBtn:hover {
+  border-color: var(--color-yellow);
+  background: rgba(245,197,24,0.1);
+}
+
+.stats {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.statNum {
+  font-size: 1.7rem;
+  font-weight: 900;
+  color: var(--color-yellow);
+}
+
+.statLabel {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.7);
+}
+
+.statDivider {
+  width: 1px;
+  height: 36px;
+  background: rgba(255,255,255,0.25);
+}
+
+.visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 320px;
+}
+
+.circle {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-yellow) 0%, var(--color-yellow-light) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 12px 48px rgba(0,0,0,0.18);
+  position: relative;
+  z-index: 1;
+}
+
+.bigEmoji {
+  font-size: 8rem;
+  filter: drop-shadow(0 4px 16px rgba(0,0,0,0.2));
+}
+
+.floatBadge1 {
+  position: absolute;
+  top: 10px;
+  right: 0;
+  background: var(--color-white);
+  color: var(--color-green-dark);
+  font-weight: 700;
+  font-size: 0.88rem;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  animation: floatUp 3s ease-in-out infinite alternate;
+}
+
+.floatBadge2 {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  background: var(--color-green);
+  color: var(--color-yellow);
+  font-weight: 700;
+  font-size: 0.88rem;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  animation: floatUp 3.5s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes floatUp {
+  from { transform: translateY(0); }
+  to { transform: translateY(-12px); }
+}
+
+.wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  line-height: 0;
+}
+
+.wave svg {
+  width: 100%;
+  height: 80px;
+  display: block;
+}
+
+@media (max-width: 800px) {
+  .inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .title {
+    font-size: 2.2rem;
+  }
+
+  .actions {
+    justify-content: center;
+  }
+
+  .stats {
+    justify-content: center;
+  }
+
+  .subtitle {
+    margin: 0 auto;
+  }
+
+  .visual {
+    min-height: 220px;
+  }
+
+  .circle {
+    width: 200px;
+    height: 200px;
+  }
+
+  .bigEmoji {
+    font-size: 5.5rem;
+  }
+}

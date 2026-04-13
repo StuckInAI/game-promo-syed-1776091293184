@@ -1,0 +1,221 @@
+.section {
+  padding: 5rem 1.5rem;
+  background: linear-gradient(180deg, #f0faf4 0%, var(--color-bg) 100%);
+}
+
+.inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.tag {
+  background: var(--color-green);
+  color: var(--color-white);
+  font-weight: 700;
+  font-size: 0.82rem;
+  padding: 0.3rem 0.9rem;
+  border-radius: 20px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: 2.1rem;
+  font-weight: 800;
+  color: var(--color-green-dark);
+}
+
+.subtitle {
+  color: var(--color-text-muted);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.filters {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 2.5rem;
+}
+
+.filterBtn {
+  padding: 0.5rem 1.4rem;
+  border-radius: 25px;
+  border: 2px solid var(--color-green);
+  background: transparent;
+  color: var(--color-green);
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: background var(--transition), color var(--transition);
+}
+
+.filterBtn:hover {
+  background: var(--color-green);
+  color: var(--color-white);
+}
+
+.filterBtnActive {
+  background: var(--color-green);
+  color: var(--color-white);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.4rem;
+}
+
+.card {
+  background: var(--color-white);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  position: relative;
+  transition: transform var(--transition), box-shadow var(--transition);
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 36px rgba(46,139,87,0.14);
+}
+
+.badge {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  background: var(--color-yellow);
+  color: var(--color-green-dark);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.22rem 0.65rem;
+  border-radius: 12px;
+  z-index: 1;
+}
+
+.emojiWrap {
+  background: linear-gradient(135deg, #f6ffe8 0%, #e8f9e0 100%);
+  padding: 2rem 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.emoji {
+  font-size: 4rem;
+  filter: drop-shadow(0 2px 6px rgba(0,0,0,0.1));
+}
+
+.cardBody {
+  padding: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  flex: 1;
+}
+
+.category {
+  font-size: 0.78rem;
+  color: var(--color-green);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.name {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.cardFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.5rem;
+}
+
+.price {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--color-green-dark);
+}
+
+.addBtn {
+  background: var(--color-yellow);
+  color: var(--color-green-dark);
+  border: none;
+  padding: 0.42rem 0.9rem;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  transition: background var(--transition), transform var(--transition);
+}
+
+.addBtn:hover:not(:disabled) {
+  background: var(--color-yellow-light);
+  transform: scale(1.05);
+}
+
+.addedBtn {
+  background: var(--color-green-light);
+  color: var(--color-white);
+}
+
+.cartBar {
+  margin-top: 2.5rem;
+  background: var(--color-green-dark);
+  color: var(--color-white);
+  border-radius: var(--border-radius);
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 600;
+  font-size: 1rem;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.12);
+  animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.checkoutBtn {
+  background: var(--color-yellow);
+  color: var(--color-green-dark);
+  border: none;
+  padding: 0.55rem 1.5rem;
+  border-radius: 25px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  transition: background var(--transition);
+}
+
+.checkoutBtn:hover {
+  background: var(--color-yellow-light);
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

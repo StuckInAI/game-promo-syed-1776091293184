@@ -1,0 +1,38 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --color-yellow: #F5C518;
+  --color-yellow-light: #FFE066;
+  --color-yellow-dark: #C9A000;
+  --color-green: #2E8B57;
+  --color-green-light: #4CAF78;
+  --color-green-dark: #1B5E38;
+  --color-bg: #FFFDF0;
+  --color-text: #1a1a1a;
+  --color-text-muted: #555;
+  --color-white: #ffffff;
+  --border-radius: 10px;
+  --shadow: 0 4px 16px rgba(0,0,0,0.10);
+  --transition: 0.2s ease;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
